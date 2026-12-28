@@ -57,7 +57,8 @@ The book also has a "Beta tester kit": the best gear, 100,000 groschen and every
 
 [size=4][b][color=#c0473a]Reports and logs[/color][/b][/size]
 This beta sends its log to the author: at the start and at the exit, every minute in co-op (every 3 minutes alone), and when something breaks. Names, chat, lobby codes, Steam IDs, addresses and folders are cut out first, and memory dumps are never sent. At the start the mod also asks GitHub whether there is a new version. To turn the reports off, put this in [font=Courier New]Bin\Win64\co_deliverance.ini[/font]:
-[telemetry] send_reports=0
+[font=Courier New][telemetry][/font]
+[font=Courier New]send_reports=0[/font]
 With [font=Courier New]send_logs=0[/font] instead, only the logs are turned off and error reports stay on.
 
 [size=4][b][color=#c0473a]Requirements[/color][/b][/size]
@@ -66,6 +67,7 @@ Kingdom Come: Deliverance on Steam, the current version (1.9.8). Everybody needs
 [size=4][b][color=#c0473a]License[/color][/b][/size]
 © 2026 ImmortalSouull. All rights reserved — this mod is [b]not open source[/b]. It is published only here on GitHub and on [url=https://www.nexusmods.com/kingdomcomedeliverance/mods/2571]Nexus Mods[/url]. You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission — Discord: [b]immortal_souul[/b]. Full terms: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/LICENSE]LICENSE[/url]; third-party parts: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
 
+[b]Русский[/b]
 [spoiler=Русский]
 [b]Kingdom Come Co-Deliverance[/b] — кооператив для первой [b]Kingdom Come: Deliverance[/b]: проходите сюжет хоста вместе, до 4 игроков.
 
@@ -126,7 +128,8 @@ Kingdom Come: Deliverance on Steam, the current version (1.9.8). Everybody needs
 
 [size=4][b][color=#c0473a]Отчёты и журнал[/color][/b][/size]
 Эта бета отправляет автору свой журнал: при запуске и выходе, каждую минуту в кооперативе (раз в 3 минуты в одиночку) и когда что-то ломается. Имена, чат, коды лобби, Steam ID, адреса и папки сначала вырезаются, дампы памяти не отправляются никогда. При запуске мод ещё спрашивает у GitHub, вышла ли новая версия. Чтобы выключить отчёты, добавьте в [font=Courier New]Bin\Win64\co_deliverance.ini[/font]:
-[telemetry] send_reports=0
+[font=Courier New][telemetry][/font]
+[font=Courier New]send_reports=0[/font]
 Если вместо этого написать [font=Courier New]send_logs=0[/font], выключатся только журналы, а отчёты об ошибках останутся.
 
 [size=4][b][color=#c0473a]Требования[/color][/b][/size]
@@ -136,6 +139,7 @@ Kingdom Come: Deliverance в Steam, текущая версия (1.9.8). Вер�
 © 2026 ImmortalSouull. Все права защищены — это [b]не открытый исходный код[/b]. Мод публикуется только здесь, на GitHub, и на [url=https://www.nexusmods.com/kingdomcomedeliverance/mods/2571]Nexus Mods[/url]. Можно играть, показывать мод в видео и на стримах (с названием мода, автором ImmortalSouull и ссылкой на страницу, откуда он скачан) и добавлять его в коллекции Nexus. Перезаливы, изменённые версии, переводы и использование кода — только с моего разрешения, Discord: [b]immortal_souul[/b]. Полные условия: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/LICENSE]LICENSE[/url]; чужие компоненты: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
 [/spoiler]
 
+[b]Polski[/b]
 [spoiler=Polski]
 [b]Kingdom Come Co-Deliverance[/b] — kooperacja do pierwszego [b]Kingdom Come: Deliverance[/b]: przeżywajcie razem fabułę gospodarza, do 4 graczy.
 
@@ -196,7 +200,8 @@ W księdze jest też „Zestaw testera”: najlepszy ekwipunek, 100 000 groszy i
 
 [size=4][b][color=#c0473a]Raporty i dziennik[/color][/b][/size]
 Ta beta wysyła autorowi swój dziennik: przy starcie i wyjściu, co minutę w kooperacji (co 3 minuty solo) i gdy coś się zepsuje. Nazwy, czat, kody lobby, Steam ID, adresy i foldery są najpierw wycinane, a zrzuty pamięci nigdy nie są wysyłane. Przy starcie mod pyta też GitHuba o nową wersję. Aby wyłączyć raporty, dodaj do [font=Courier New]Bin\Win64\co_deliverance.ini[/font]:
-[telemetry] send_reports=0
+[font=Courier New][telemetry][/font]
+[font=Courier New]send_reports=0[/font]
 Jeśli zamiast tego wpiszesz [font=Courier New]send_logs=0[/font], wyłączysz tylko dzienniki, a raporty o błędach zostaną.
 
 [size=4][b][color=#c0473a]Wymagania[/color][/b][/size]
@@ -206,6 +211,7 @@ Kingdom Come: Deliverance na Steam, aktualna wersja (1.9.8). Wszyscy muszą mie�
 © 2026 ImmortalSouull. Wszelkie prawa zastrzeżone — ten mod [b]nie jest open source[/b]. Publikuję go tylko tutaj, na GitHubie, i na [url=https://www.nexusmods.com/kingdomcomedeliverance/mods/2571]Nexus Mods[/url]. Możesz w niego grać, pokazywać go w filmach i na streamach (podając nazwę moda, autora ImmortalSouull i link do strony, z której go pobrano) oraz dodawać go do kolekcji Nexus. Ponowne wrzucanie, zmienione wersje, tłumaczenia i używanie kodu wymagają mojej zgody — Discord: [b]immortal_souul[/b]. Pełne warunki: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/LICENSE]LICENSE[/url]; komponenty innych autorów: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
 [/spoiler]
 
+[b]Deutsch[/b]
 [spoiler=Deutsch]
 [b]Kingdom Come Co-Deliverance[/b] — Koop für das erste [b]Kingdom Come: Deliverance[/b]: erlebt die Geschichte des Hosts gemeinsam, bis zu 4 Spieler.
 
@@ -266,7 +272,8 @@ Im Buch gibt es auch eine „Tester-Ausrüstung“: die beste Ausrüstung, 100 0
 
 [size=4][b][color=#c0473a]Berichte und Log[/color][/b][/size]
 Diese Beta schickt dem Autor ihr Log: beim Start und beim Beenden, im Koop jede Minute (allein alle 3 Minuten) und wenn etwas kaputtgeht. Namen, Chat, Lobby-Codes, Steam-IDs, Adressen und Ordner werden vorher entfernt, Speicherabbilder werden nie gesendet. Beim Start fragt die Mod außerdem GitHub nach einer neuen Version. Zum Abschalten der Berichte kommt das in [font=Courier New]Bin\Win64\co_deliverance.ini[/font]:
-[telemetry] send_reports=0
+[font=Courier New][telemetry][/font]
+[font=Courier New]send_reports=0[/font]
 Mit [font=Courier New]send_logs=0[/font] stattdessen werden nur die Logs abgeschaltet, Fehlerberichte bleiben an.
 
 [size=4][b][color=#c0473a]Voraussetzungen[/color][/b][/size]
@@ -276,6 +283,7 @@ Kingdom Come: Deliverance auf Steam, die aktuelle Version (1.9.8). Alle brauchen
 © 2026 ImmortalSouull. Alle Rechte vorbehalten — diese Mod ist [b]nicht Open Source[/b]. Sie wird nur hier auf GitHub und auf [url=https://www.nexusmods.com/kingdomcomedeliverance/mods/2571]Nexus Mods[/url] veröffentlicht. Ihr dürft sie spielen, in Videos und Streams zeigen (nennt die Mod, ihren Autor ImmortalSouull und die Seite, von der ihr sie habt, mit Link) und zu Nexus-Collections hinzufügen. Erneutes Hochladen, veränderte Versionen, Übersetzungen und die Wiederverwendung des Codes nur mit meiner Erlaubnis — Discord: [b]immortal_souul[/b]. Vollständige Bedingungen: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/LICENSE]LICENSE[/url]; Teile Dritter: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
 [/spoiler]
 
+[b]Español[/b]
 [spoiler=Español]
 [b]Kingdom Come Co-Deliverance[/b] — cooperativo para el primer [b]Kingdom Come: Deliverance[/b]: vivid juntos la historia del anfitrión, hasta 4 jugadores.
 
@@ -336,7 +344,8 @@ En el libro también hay un «Equipo de probador»: el mejor equipo, 100 000 gro
 
 [size=4][b][color=#c0473a]Informes y registro[/color][/b][/size]
 Esta beta envía su registro al autor: al iniciar y al salir, cada minuto en cooperativo (cada 3 minutos a solas) y cuando algo se rompe. Antes se eliminan los nombres, el chat, los códigos de sala, los Steam ID, las direcciones y las carpetas, y los volcados de memoria no se envían nunca. Al iniciar, el mod también pregunta a GitHub si hay una versión nueva. Para desactivar los informes, pon esto en [font=Courier New]Bin\Win64\co_deliverance.ini[/font]:
-[telemetry] send_reports=0
+[font=Courier New][telemetry][/font]
+[font=Courier New]send_reports=0[/font]
 Con [font=Courier New]send_logs=0[/font] en su lugar solo se desactivan los registros y los informes de errores siguen activos.
 
 [size=4][b][color=#c0473a]Requisitos[/color][/b][/size]
@@ -346,6 +355,7 @@ Kingdom Come: Deliverance en Steam, la versión actual (1.9.8). Todos necesitan 
 © 2026 ImmortalSouull. Todos los derechos reservados — este mod [b]no es de código abierto[/b]. Solo se publica aquí en GitHub y en [url=https://www.nexusmods.com/kingdomcomedeliverance/mods/2571]Nexus Mods[/url]. Puedes jugarlo, mostrarlo en vídeos y directos (indica el mod, su autor ImmortalSouull y la página de la que lo descargaste, con un enlace) y añadirlo a colecciones de Nexus. Volver a subirlo, versiones modificadas, traducciones y reutilizar el código requieren mi permiso — Discord: [b]immortal_souul[/b]. Términos completos: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/LICENSE]LICENSE[/url]; partes de terceros: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
 [/spoiler]
 
+[b]Português (BR)[/b]
 [spoiler=Português (BR)]
 [b]Kingdom Come Co-Deliverance[/b] — cooperativo para o primeiro [b]Kingdom Come: Deliverance[/b]: vivam juntos a história do anfitrião, até 4 jogadores.
 
@@ -406,7 +416,8 @@ No livro também há um "Kit de testador": o melhor equipamento, 100.000 grosche
 
 [size=4][b][color=#c0473a]Relatórios e log[/color][/b][/size]
 Esta beta envia o log ao autor: ao iniciar e ao sair, a cada minuto no cooperativo (a cada 3 minutos sozinho) e quando algo quebra. Nomes, chat, códigos de sala, Steam IDs, endereços e pastas são removidos antes, e despejos de memória nunca são enviados. Ao iniciar, o mod também pergunta ao GitHub se há uma versão nova. Para desligar os relatórios, coloque isto em [font=Courier New]Bin\Win64\co_deliverance.ini[/font]:
-[telemetry] send_reports=0
+[font=Courier New][telemetry][/font]
+[font=Courier New]send_reports=0[/font]
 Com [font=Courier New]send_logs=0[/font] no lugar, só os logs são desligados e os relatórios de erro continuam.
 
 [size=4][b][color=#c0473a]Requisitos[/color][/b][/size]
@@ -416,6 +427,7 @@ Kingdom Come: Deliverance no Steam, a versão atual (1.9.8). Todos precisam da m
 © 2026 ImmortalSouull. Todos os direitos reservados — este mod [b]não é de código aberto[/b]. Ele é publicado só aqui no GitHub e no [url=https://www.nexusmods.com/kingdomcomedeliverance/mods/2571]Nexus Mods[/url]. Você pode jogá-lo, mostrá-lo em vídeos e lives (cite o mod, seu autor ImmortalSouull e a página de onde o baixou, com link) e adicioná-lo a coleções do Nexus. Reenvios, versões modificadas, traduções e reutilização do código precisam da minha permissão — Discord: [b]immortal_souul[/b]. Termos completos: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/LICENSE]LICENSE[/url]; partes de terceiros: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
 [/spoiler]
 
+[b]简体中文[/b]
 [spoiler=简体中文]
 [b]Kingdom Come Co-Deliverance[/b] — 初代 [b]Kingdom Come: Deliverance[/b]（天国：拯救）的合作模组：和朋友一起经历房主的剧情，最多 4 人。
 
@@ -476,7 +488,8 @@ Kingdom Come: Deliverance no Steam, a versão atual (1.9.8). Todos precisam da m
 
 [size=4][b][color=#c0473a]报告和日志[/color][/b][/size]
 这个测试版会把日志发给作者：启动和退出时、合作时每分钟一次（单人时每 3 分钟一次），以及出错时。名字、聊天、房间代码、Steam ID、地址和文件夹会先被删除，内存转储从不发送。启动时模组还会向 GitHub 查询是否有新版本。要关闭报告，请在 [font=Courier New]Bin\Win64\co_deliverance.ini[/font] 中写入：
-[telemetry] send_reports=0
+[font=Courier New][telemetry][/font]
+[font=Courier New]send_reports=0[/font]
 如果改写 [font=Courier New]send_logs=0[/font]，则只关闭日志，错误报告仍会发送。
 
 [size=4][b][color=#c0473a]要求[/color][/b][/size]
