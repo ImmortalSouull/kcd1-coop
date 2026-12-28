@@ -1,0 +1,489 @@
+[b]Kingdom Come Co-Deliverance[/b] — co-op for the first [b]Kingdom Come: Deliverance[/b]: live through the host's story together, up to 4 players.
+
+[color=#9a948e][b]First public beta (v0.4.11) — expect bugs.[/b] So far it was tested on one PC, with a program playing the 1 to 3 friends. It has not been tried yet with several real players over Steam, so you may be among the first. If something breaks, press F7 → "Send the log to the author" or write on the Nexus page: it helps a lot.[/color]
+
+[size=4][b][color=#c0473a]What works now[/color][/b][/size]
+[list]
+[*]Up to 4 players. Join through a Steam invite or a lobby code, also in the middle of a game. If the host leaves, another player takes over.
+[*][b]The host's story is shared:[/b] quests and objectives start, move on and end in your game too. Partners standing near vote on the answers in the host's dialogues.
+[*]You see your friends walk, ride, fight and carry a torch, in their own clothes and with their own weapons.
+[*]NPCs, animals, enemies and the time of day are shared with the friends near you; loot can be shared too, and you get half of the XP friends earn near you.
+[*]Enemies spread over all players and fight the same player on every screen.
+[*]Instead of dying from a blow you are knocked down for 60 s, and a friend can help you up.
+[*]Walk up to a friend and press [b]E[/b]: trade, a duel with a stake, dice, a race, archery. You can even pick their pocket.
+[*]"Fellowship": a perk branch that grows only by playing together, 8 levels and 8 perks.
+[*]If a friend is jailed, you have 60 s to pay their bail to any guard.
+[*]Chat, pings, marks on the compass, voice chat (off at first).
+[*][b]Co-op saves go to a game line of their own[/b], your single-player saves stay as they are.
+[*]A new game can skip the prologue.
+[*]Menu and notices in English, Russian, Polish, German, Czech, Spanish, Portuguese (Brazil) and Chinese (Simplified).
+[/list]
+
+[size=4][b][color=#c0473a]Not there yet[/color][/b][/size]
+[list]
+[*]Sleeping and waiting together: when one player sleeps, time can jump for everybody, and quests with a time limit can fail.
+[*]Watching cutscenes together: only the player who started one sees it, the others get a notice.
+[*]The stories of the DLCs were not tested in co-op.
+[*]Losing a quest fist fight still counts as being knocked down by an enemy. A fix is on its way.
+[/list]
+
+[size=4][b][color=#c0473a]Install[/color][/b][/size]
+[list=1]
+[*]Unzip the archive anywhere and close the game.
+[*]Run [font=Courier New]install.bat[/font]. It finds the game through Steam and first makes a copy of your saves in [font=Courier New]Saved Games\kingdomcome_backups[/font].
+[*]Start the game from Steam as usual. Everybody needs the same version of the mod.
+[/list]
+
+Uninstall: [font=Courier New]uninstall.bat[/font]. Your saves are not touched.
+
+[size=4][b][color=#c0473a]How to play[/color][/b][/size]
+[list=1]
+[*]Everybody loads a save from after the prologue, or starts a new game with "Skip the prologue: Yes". [b]A new game can delete the old saves in its slot:[/b] make a copy and read what the game asks.
+[*]One player presses [b]F7[/b] (or Esc → Co-op) and picks "Host a game for friends". The lobby code is shown there.
+[*]The others pick "Join with a code" or accept the Steam invite. You have to be Steam friends with the host; to play with others, the host picks "Host a public game".
+[*]Too far apart? F7 → Players → the friend's name → go to them.
+[/list]
+
+Keys:
+[list]
+[*][b]F7[/b] — the co-op book (menu)
+[*][b]E[/b] near a friend — talk to them
+[*][b]Y[/b] — chat
+[*][b]Middle mouse button[/b] — ping
+[*][b]F8[/b] — follow a friend after their fast travel (within 30 s)
+[/list]
+
+The book also has a "Beta tester kit": the best gear, 100,000 groschen and every skill at 20. It changes your character for good, so leave it alone if you want to play normally.
+
+[size=4][b][color=#c0473a]Reports and logs[/color][/b][/size]
+This beta sends its log to the author: at the start and at the exit, every minute in co-op (every 3 minutes alone), and when something breaks. Names, chat, lobby codes, Steam IDs, addresses and folders are cut out first, and memory dumps are never sent. At the start the mod also asks GitHub whether there is a new version. To turn the reports off, put this in [font=Courier New]Bin\Win64\co_deliverance.ini[/font]:
+[telemetry] send_reports=0
+With [font=Courier New]send_logs=0[/font] instead, only the logs are turned off and error reports stay on.
+
+[size=4][b][color=#c0473a]Requirements[/color][/b][/size]
+Kingdom Come: Deliverance on Steam, the current version (1.9.8). Everybody needs the same version of the mod. Other mods: a player can join only with mods the host has too.
+
+[size=4][b][color=#c0473a]License[/color][/b][/size]
+© 2026 ImmortalSouull. All rights reserved — this mod is [b]not open source[/b]. It is published only here on GitHub and on [url=https://www.nexusmods.com/kingdomcomedeliverance/mods/2571]Nexus Mods[/url]. You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission — Discord: [b]immortal_souul[/b]. Full terms: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/LICENSE]LICENSE[/url]; third-party parts: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+
+[spoiler=Русский]
+[b]Kingdom Come Co-Deliverance[/b] — кооператив для первой [b]Kingdom Come: Deliverance[/b]: проходите сюжет хоста вместе, до 4 игроков.
+
+[color=#9a948e][b]Первая публичная бета (v0.4.11) — возможны баги.[/b] Пока мод проверялся на одном ПК, 1–3 друзей изображала программа. С несколькими живыми игроками через Steam его ещё не пробовали, так что вы можете оказаться первыми. Если что-то сломалось, нажмите F7 → «Отправить журнал автору» или напишите на странице Nexus: это очень помогает.[/color]
+
+[size=4][b][color=#c0473a]Что уже работает[/color][/b][/size]
+[list]
+[*]До 4 игроков. Вход по приглашению Steam или по коду лобби, в том числе посреди игры. Если хост вышел, его место занимает другой игрок.
+[*][b]Сюжет хоста общий:[/b] задания и цели начинаются, продвигаются и заканчиваются и в вашей игре. В диалогах хоста за ответ голосуют те, кто стоит рядом.
+[*]Видно, как друзья ходят, ездят верхом, дерутся и несут факел, в своей одежде и со своим оружием.
+[*]NPC, животные, враги и время суток общие с друзьями рядом; добыча тоже может быть общей, а ещё вы получаете половину опыта друзей поблизости.
+[*]Враги делятся между всеми игроками и на всех экранах дерутся с одним и тем же.
+[*]Вместо смерти от удара вас сбивают с ног на 60 с, и друг может вас поднять.
+[*]Подойдите к другу и нажмите [b]E[/b]: обмен, дуэль со ставкой, кости, гонка, стрельба из лука. Можно даже обчистить ему карманы.
+[*]«Товарищество»: ветка навыков, которая растёт только от игры вместе, 8 уровней и 8 навыков.
+[*]Если друга посадили, у вас есть 60 с, чтобы заплатить за него залог любому стражнику.
+[*]Чат, метки, отметки на компасе, голосовой чат (сначала выключен).
+[*][b]Кооп-сохранения идут в отдельную линию игры[/b], одиночные остаются как были.
+[*]В новой игре можно пропустить пролог.
+[*]Меню и уведомления на английском, русском, польском, немецком, чешском, испанском, португальском (Бразилия) и упрощённом китайском.
+[/list]
+
+[size=4][b][color=#c0473a]Чего пока нет[/color][/b][/size]
+[list]
+[*]Общего сна и ожидания: если спит один, время может сдвинуться у всех, и задания со сроком могут сорваться.
+[*]Общего просмотра катсцен: её видит только тот, у кого она началась, остальные получают уведомление.
+[*]Сюжеты DLC в кооперативе не проверялись.
+[*]Проигрыш в квестовой драке на кулаках пока считается ударом врага, который сбил с ног. Исправление уже в работе.
+[/list]
+
+[size=4][b][color=#c0473a]Установка[/color][/b][/size]
+[list=1]
+[*]Распакуйте архив куда угодно и закройте игру.
+[*]Запустите [font=Courier New]install.bat[/font]. Он сам найдёт игру через Steam и сначала сделает копию сохранений в [font=Courier New]Saved Games\kingdomcome_backups[/font].
+[*]Запускайте игру из Steam как обычно. Версия мода у всех должна быть одинаковой.
+[/list]
+
+Удаление: [font=Courier New]uninstall.bat[/font]. Сохранения не трогаются.
+
+[size=4][b][color=#c0473a]Как играть[/color][/b][/size]
+[list=1]
+[*]Все загружают сохранение после пролога или начинают новую игру с пунктом «Пропустить пролог: Да». [b]Новая игра может удалить старые сохранения в своём слоте:[/b] сделайте копию и прочитайте, что спрашивает игра.
+[*]Один игрок нажимает [b]F7[/b] (или Esc → «Кооп») и выбирает «Создать игру для друзей». Там же показан код лобби.
+[*]Остальные выбирают «Войти по коду» или принимают приглашение Steam. Нужно быть в друзьях у хоста в Steam; чтобы играть с другими, хост выбирает «Создать открытую игру».
+[*]Далеко друг от друга? F7 → «Игроки» → имя друга → перейти к нему.
+[/list]
+
+Клавиши:
+[list]
+[*][b]F7[/b] — книга коопа (меню)
+[*][b]E[/b] рядом с другом — поговорить с ним
+[*][b]Y[/b] — чат
+[*][b]Средняя кнопка мыши[/b] — метка
+[*][b]F8[/b] — последовать за другом после его быстрого перемещения (в течение 30 с)
+[/list]
+
+В книге есть и «Набор тестера»: лучшее снаряжение, 100 000 грошей и все навыки на 20. Он меняет вашего персонажа насовсем, поэтому не берите его, если хотите играть как обычно.
+
+[size=4][b][color=#c0473a]Отчёты и журнал[/color][/b][/size]
+Эта бета отправляет автору свой журнал: при запуске и выходе, каждую минуту в кооперативе (раз в 3 минуты в одиночку) и когда что-то ломается. Имена, чат, коды лобби, Steam ID, адреса и папки сначала вырезаются, дампы памяти не отправляются никогда. При запуске мод ещё спрашивает у GitHub, вышла ли новая версия. Чтобы выключить отчёты, добавьте в [font=Courier New]Bin\Win64\co_deliverance.ini[/font]:
+[telemetry] send_reports=0
+Если вместо этого написать [font=Courier New]send_logs=0[/font], выключатся только журналы, а отчёты об ошибках останутся.
+
+[size=4][b][color=#c0473a]Требования[/color][/b][/size]
+Kingdom Come: Deliverance в Steam, текущая версия (1.9.8). Версия мода у всех должна быть одинаковой. Другие моды: войти можно только с теми, которые есть и у хоста.
+
+[size=4][b][color=#c0473a]Лицензия[/color][/b][/size]
+© 2026 ImmortalSouull. Все права защищены — это [b]не открытый исходный код[/b]. Мод публикуется только здесь, на GitHub, и на [url=https://www.nexusmods.com/kingdomcomedeliverance/mods/2571]Nexus Mods[/url]. Можно играть, показывать мод в видео и на стримах (с названием мода, автором ImmortalSouull и ссылкой на страницу, откуда он скачан) и добавлять его в коллекции Nexus. Перезаливы, изменённые версии, переводы и использование кода — только с моего разрешения, Discord: [b]immortal_souul[/b]. Полные условия: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/LICENSE]LICENSE[/url]; чужие компоненты: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Polski]
+[b]Kingdom Come Co-Deliverance[/b] — kooperacja do pierwszego [b]Kingdom Come: Deliverance[/b]: przeżywajcie razem fabułę gospodarza, do 4 graczy.
+
+[color=#9a948e][b]Pierwsza publiczna beta (v0.4.11) — spodziewaj się błędów.[/b] Dotąd mod był testowany na jednym komputerze, a 1–3 przyjaciół udawał program. Nikt jeszcze nie próbował go z kilkoma prawdziwymi graczami przez Steam, więc możesz być jednym z pierwszych. Jeśli coś się zepsuje, naciśnij F7 → „Wyślij dziennik autorowi” albo napisz na stronie Nexus: to bardzo pomaga.[/color]
+
+[size=4][b][color=#c0473a]Co już działa[/color][/b][/size]
+[list]
+[*]Do 4 graczy. Dołączanie przez zaproszenie Steam albo kod lobby, także w trakcie gry. Jeśli gospodarz wyjdzie, jego miejsce zajmuje inny gracz.
+[*][b]Fabuła gospodarza jest wspólna:[/b] zadania i cele zaczynają się, postępują i kończą także w twojej grze. W dialogach gospodarza na odpowiedź głosują ci, którzy stoją obok.
+[*]Widać, jak przyjaciele chodzą, jeżdżą konno, walczą i niosą pochodnię, w swoich ubraniach i ze swoją bronią.
+[*]Postacie, zwierzęta, wrogowie i pora dnia są wspólne z przyjaciółmi w pobliżu; łup też może być wspólny, a do tego dostajesz połowę doświadczenia przyjaciół obok.
+[*]Wrogowie dzielą się między wszystkich graczy i na każdym ekranie walczą z tym samym.
+[*]Zamiast zginąć od ciosu padasz na 60 s, a przyjaciel może cię podnieść.
+[*]Podejdź do przyjaciela i naciśnij [b]E[/b]: wymiana, pojedynek o stawkę, kości, wyścig, łucznictwo. Możesz mu nawet opróżnić kieszenie.
+[*]„Braterstwo”: gałąź umiejętności, która rośnie tylko od wspólnej gry, 8 poziomów i 8 umiejętności.
+[*]Gdy przyjaciel trafi do więzienia, masz 60 s, by wpłacić za niego kaucję u dowolnego strażnika.
+[*]Czat, znaczniki, znaki na kompasie, czat głosowy (na początku wyłączony).
+[*][b]Zapisy co-op trafiają do osobnej linii gry[/b], zapisy z gry solo zostają nietknięte.
+[*]W nowej grze można pominąć prolog.
+[*]Menu i powiadomienia po angielsku, rosyjsku, polsku, niemiecku, czesku, hiszpańsku, portugalsku (Brazylia) i chińsku (uproszczonym).
+[/list]
+
+[size=4][b][color=#c0473a]Czego jeszcze nie ma[/color][/b][/size]
+[list]
+[*]Wspólnego snu i czekania: gdy śpi jeden gracz, czas może przeskoczyć u wszystkich, a zadania z limitem czasu mogą się nie udać.
+[*]Wspólnego oglądania przerywników: widzi je tylko gracz, u którego się zaczęły, pozostali dostają powiadomienie.
+[*]Fabuły DLC nie były sprawdzane w kooperacji.
+[*]Przegrana w bójce na pięści z zadania nadal liczy się jak powalenie przez wroga. Poprawka jest w drodze.
+[/list]
+
+[size=4][b][color=#c0473a]Instalacja[/color][/b][/size]
+[list=1]
+[*]Rozpakuj archiwum w dowolnym miejscu i zamknij grę.
+[*]Uruchom [font=Courier New]install.bat[/font]. Sam znajdzie grę przez Steam i najpierw zrobi kopię zapisów w [font=Courier New]Saved Games\kingdomcome_backups[/font].
+[*]Uruchamiaj grę ze Steam jak zwykle. Wszyscy muszą mieć tę samą wersję moda.
+[/list]
+
+Odinstalowanie: [font=Courier New]uninstall.bat[/font]. Zapisy pozostają nietknięte.
+
+[size=4][b][color=#c0473a]Jak grać[/color][/b][/size]
+[list=1]
+[*]Wszyscy wczytują zapis po prologu albo zaczynają nową grę z opcją „Pomiń prolog: Tak”. [b]Nowa gra może usunąć stare zapisy w swoim miejscu:[/b] zrób kopię i przeczytaj, o co pyta gra.
+[*]Jeden gracz naciska [b]F7[/b] (albo Esc → „Kooperacja”) i wybiera „Utwórz grę dla przyjaciół”. Tam widać kod lobby.
+[*]Pozostali wybierają „Dołącz kodem” albo przyjmują zaproszenie Steam. Trzeba mieć gospodarza w znajomych na Steam; aby grać z innymi, gospodarz wybiera „Utwórz grę publiczną”.
+[*]Jesteście daleko od siebie? F7 → gracze → imię przyjaciela → idź do niego.
+[/list]
+
+Klawisze:
+[list]
+[*][b]F7[/b] — księga co-op (menu)
+[*][b]E[/b] obok przyjaciela — rozmowa
+[*][b]Y[/b] — czat
+[*][b]Środkowy przycisk myszy[/b] — znacznik
+[*][b]F8[/b] — podążaj za przyjacielem po jego szybkiej podróży (w ciągu 30 s)
+[/list]
+
+W księdze jest też „Zestaw testera”: najlepszy ekwipunek, 100 000 groszy i wszystkie umiejętności na 20. Zmienia postać na stałe, więc nie bierz go, jeśli chcesz grać normalnie.
+
+[size=4][b][color=#c0473a]Raporty i dziennik[/color][/b][/size]
+Ta beta wysyła autorowi swój dziennik: przy starcie i wyjściu, co minutę w kooperacji (co 3 minuty solo) i gdy coś się zepsuje. Nazwy, czat, kody lobby, Steam ID, adresy i foldery są najpierw wycinane, a zrzuty pamięci nigdy nie są wysyłane. Przy starcie mod pyta też GitHuba o nową wersję. Aby wyłączyć raporty, dodaj do [font=Courier New]Bin\Win64\co_deliverance.ini[/font]:
+[telemetry] send_reports=0
+Jeśli zamiast tego wpiszesz [font=Courier New]send_logs=0[/font], wyłączysz tylko dzienniki, a raporty o błędach zostaną.
+
+[size=4][b][color=#c0473a]Wymagania[/color][/b][/size]
+Kingdom Come: Deliverance na Steam, aktualna wersja (1.9.8). Wszyscy muszą mieć tę samą wersję moda. Inne mody: dołączyć można tylko z tymi, które ma też gospodarz.
+
+[size=4][b][color=#c0473a]Licencja[/color][/b][/size]
+© 2026 ImmortalSouull. Wszelkie prawa zastrzeżone — ten mod [b]nie jest open source[/b]. Publikuję go tylko tutaj, na GitHubie, i na [url=https://www.nexusmods.com/kingdomcomedeliverance/mods/2571]Nexus Mods[/url]. Możesz w niego grać, pokazywać go w filmach i na streamach (podając nazwę moda, autora ImmortalSouull i link do strony, z której go pobrano) oraz dodawać go do kolekcji Nexus. Ponowne wrzucanie, zmienione wersje, tłumaczenia i używanie kodu wymagają mojej zgody — Discord: [b]immortal_souul[/b]. Pełne warunki: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/LICENSE]LICENSE[/url]; komponenty innych autorów: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Deutsch]
+[b]Kingdom Come Co-Deliverance[/b] — Koop für das erste [b]Kingdom Come: Deliverance[/b]: erlebt die Geschichte des Hosts gemeinsam, bis zu 4 Spieler.
+
+[color=#9a948e][b]Erste öffentliche Beta (v0.4.11) — rechne mit Fehlern.[/b] Bisher wurde die Mod auf einem einzigen PC getestet, 1 bis 3 Freunde spielte ein Programm. Mit mehreren echten Spielern über Steam hat sie noch niemand ausprobiert, du gehörst also vielleicht zu den Ersten. Wenn etwas kaputtgeht, drücke F7 → „Log an den Autor senden“ oder schreib auf der Nexus-Seite: Das hilft sehr.[/color]
+
+[size=4][b][color=#c0473a]Was schon geht[/color][/b][/size]
+[list]
+[*]Bis zu 4 Spieler. Beitritt per Steam-Einladung oder Lobby-Code, auch mitten im Spiel. Geht der Host, übernimmt ein anderer Spieler.
+[*][b]Die Geschichte des Hosts ist gemeinsam:[/b] Aufgaben und Ziele beginnen, laufen weiter und enden auch in deinem Spiel. In den Dialogen des Hosts stimmen die Umstehenden über die Antwort ab.
+[*]Du siehst deine Freunde gehen, reiten, kämpfen und eine Fackel tragen, in ihrer eigenen Kleidung und mit ihren eigenen Waffen.
+[*]NPCs, Tiere, Gegner und Tageszeit teilst du mit den Freunden in der Nähe; auch Beute kann geteilt werden, und du bekommst die Hälfte der Erfahrung von Freunden neben dir.
+[*]Gegner verteilen sich auf alle Spieler und kämpfen auf jedem Bildschirm gegen denselben.
+[*]Statt an einem Schlag zu sterben, gehst du für 60 s zu Boden, und ein Freund kann dir aufhelfen.
+[*]Geh zu einem Freund und drücke [b]E[/b]: Handel, Duell mit Einsatz, Würfeln, Wettrennen, Bogenschießen. Du kannst ihm sogar die Taschen leeren.
+[*]„Kameradschaft“: ein Talentzweig, der nur durch gemeinsames Spielen wächst, 8 Stufen und 8 Talente.
+[*]Sitzt ein Freund im Kerker, hast du 60 s, um bei einer beliebigen Wache seine Kaution zu zahlen.
+[*]Chat, Markierungen, Zeichen auf dem Kompass, Sprachchat (zuerst aus).
+[*][b]Koop-Spielstände landen in einer eigenen Spiellinie[/b], deine Einzelspieler-Spielstände bleiben, wie sie sind.
+[*]Ein neues Spiel kann den Prolog überspringen.
+[*]Menü und Hinweise auf Englisch, Russisch, Polnisch, Deutsch, Tschechisch, Spanisch, Portugiesisch (Brasilien) und Chinesisch (vereinfacht).
+[/list]
+
+[size=4][b][color=#c0473a]Was noch fehlt[/color][/b][/size]
+[list]
+[*]Gemeinsam schlafen und warten: Schläft ein Spieler, kann die Zeit bei allen springen, und Aufgaben mit Zeitlimit können scheitern.
+[*]Zwischensequenzen gemeinsam ansehen: Nur wer sie ausgelöst hat, sieht sie, die anderen bekommen einen Hinweis.
+[*]Die Geschichten der DLCs wurden im Koop nicht getestet.
+[*]Eine verlorene Faustkampf-Aufgabe zählt noch, als hätte dich ein Gegner niedergeschlagen. Die Korrektur ist unterwegs.
+[/list]
+
+[size=4][b][color=#c0473a]Installation[/color][/b][/size]
+[list=1]
+[*]Entpacke das Archiv irgendwohin und schließe das Spiel.
+[*]Starte [font=Courier New]install.bat[/font]. Es findet das Spiel über Steam und legt zuerst eine Kopie deiner Spielstände in [font=Courier New]Saved Games\kingdomcome_backups[/font] an.
+[*]Starte das Spiel wie gewohnt über Steam. Alle brauchen dieselbe Version der Mod.
+[/list]
+
+Entfernen: [font=Courier New]uninstall.bat[/font]. Deine Spielstände werden nicht angerührt.
+
+[size=4][b][color=#c0473a]So wird gespielt[/color][/b][/size]
+[list=1]
+[*]Alle laden einen Spielstand nach dem Prolog oder beginnen ein neues Spiel mit „Prolog überspringen: Ja“. [b]Ein neues Spiel kann die alten Spielstände auf seinem Platz löschen:[/b] Mach eine Kopie und lies, was das Spiel fragt.
+[*]Ein Spieler drückt [b]F7[/b] (oder Esc → „Koop“) und wählt „Spiel für Freunde erstellen“. Dort steht der Lobby-Code.
+[*]Die anderen wählen „Mit Code beitreten“ oder nehmen die Steam-Einladung an. Ihr müsst mit dem Host auf Steam befreundet sein; für andere wählt der Host „Öffentliches Spiel erstellen“.
+[*]Zu weit auseinander? F7 → Spieler → Name des Freundes → zu ihm gehen.
+[/list]
+
+Tasten:
+[list]
+[*][b]F7[/b] — das Koop-Buch (Menü)
+[*][b]E[/b] neben einem Freund — mit ihm reden
+[*][b]Y[/b] — Chat
+[*][b]Mittlere Maustaste[/b] — Markierung
+[*][b]F8[/b] — einem Freund nach seiner Schnellreise folgen (innerhalb von 30 s)
+[/list]
+
+Im Buch gibt es auch eine „Tester-Ausrüstung“: die beste Ausrüstung, 100 000 Groschen und alle Fähigkeiten auf 20. Sie verändert deine Figur dauerhaft, also lass sie liegen, wenn du normal spielen willst.
+
+[size=4][b][color=#c0473a]Berichte und Log[/color][/b][/size]
+Diese Beta schickt dem Autor ihr Log: beim Start und beim Beenden, im Koop jede Minute (allein alle 3 Minuten) und wenn etwas kaputtgeht. Namen, Chat, Lobby-Codes, Steam-IDs, Adressen und Ordner werden vorher entfernt, Speicherabbilder werden nie gesendet. Beim Start fragt die Mod außerdem GitHub nach einer neuen Version. Zum Abschalten der Berichte kommt das in [font=Courier New]Bin\Win64\co_deliverance.ini[/font]:
+[telemetry] send_reports=0
+Mit [font=Courier New]send_logs=0[/font] stattdessen werden nur die Logs abgeschaltet, Fehlerberichte bleiben an.
+
+[size=4][b][color=#c0473a]Voraussetzungen[/color][/b][/size]
+Kingdom Come: Deliverance auf Steam, die aktuelle Version (1.9.8). Alle brauchen dieselbe Version der Mod. Andere Mods: Beitreten geht nur mit solchen, die auch der Host hat.
+
+[size=4][b][color=#c0473a]Lizenz[/color][/b][/size]
+© 2026 ImmortalSouull. Alle Rechte vorbehalten — diese Mod ist [b]nicht Open Source[/b]. Sie wird nur hier auf GitHub und auf [url=https://www.nexusmods.com/kingdomcomedeliverance/mods/2571]Nexus Mods[/url] veröffentlicht. Ihr dürft sie spielen, in Videos und Streams zeigen (nennt die Mod, ihren Autor ImmortalSouull und die Seite, von der ihr sie habt, mit Link) und zu Nexus-Collections hinzufügen. Erneutes Hochladen, veränderte Versionen, Übersetzungen und die Wiederverwendung des Codes nur mit meiner Erlaubnis — Discord: [b]immortal_souul[/b]. Vollständige Bedingungen: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/LICENSE]LICENSE[/url]; Teile Dritter: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Español]
+[b]Kingdom Come Co-Deliverance[/b] — cooperativo para el primer [b]Kingdom Come: Deliverance[/b]: vivid juntos la historia del anfitrión, hasta 4 jugadores.
+
+[color=#9a948e][b]Primera beta pública (v0.4.11) — espera errores.[/b] Hasta ahora se ha probado en un solo PC, con un programa haciendo de 1 a 3 amigos. Nadie la ha probado todavía con varios jugadores reales por Steam, así que puedes ser de los primeros. Si algo se rompe, pulsa F7 → «Enviar el registro al autor» o escribe en la página de Nexus: ayuda mucho.[/color]
+
+[size=4][b][color=#c0473a]Lo que ya funciona[/color][/b][/size]
+[list]
+[*]Hasta 4 jugadores. Se entra con una invitación de Steam o un código de sala, también a mitad de partida. Si el anfitrión se va, otro jugador ocupa su lugar.
+[*][b]La historia del anfitrión es compartida:[/b] las misiones y los objetivos empiezan, avanzan y terminan también en tu partida. En los diálogos del anfitrión, los que están cerca votan la respuesta.
+[*]Ves a tus amigos caminar, montar a caballo, luchar y llevar una antorcha, con su propia ropa y sus propias armas.
+[*]Los personajes, los animales, los enemigos y la hora del día se comparten con los amigos cercanos; el botín también se puede compartir, y recibes la mitad de la experiencia de los amigos que tienes al lado.
+[*]Los enemigos se reparten entre todos los jugadores y en todas las pantallas luchan contra el mismo.
+[*]En lugar de morir de un golpe, caes derribado 60 s y un amigo puede levantarte.
+[*]Acércate a un amigo y pulsa [b]E[/b]: intercambio, duelo con apuesta, dados, carrera, tiro con arco. Hasta puedes robarle del bolsillo.
+[*]«Camaradería»: una rama de habilidades que solo crece jugando juntos, 8 niveles y 8 habilidades.
+[*]Si encarcelan a un amigo, tienes 60 s para pagar su fianza a cualquier guardia.
+[*]Chat, marcas, señales en la brújula, chat de voz (al principio desactivado).
+[*][b]Los guardados cooperativos van a una línea de juego aparte[/b], tus guardados de un jugador se quedan como están.
+[*]En una partida nueva se puede saltar el prólogo.
+[*]Menú y avisos en inglés, ruso, polaco, alemán, checo, español, portugués (Brasil) y chino (simplificado).
+[/list]
+
+[size=4][b][color=#c0473a]Lo que falta[/color][/b][/size]
+[list]
+[*]Dormir y esperar juntos: si un jugador duerme, el tiempo puede saltar para todos y las misiones con límite de tiempo pueden fallar.
+[*]Ver las escenas juntos: solo la ve quien la empezó, los demás reciben un aviso.
+[*]Las historias de los DLC no se han probado en cooperativo.
+[*]Perder una pelea a puñetazos de una misión todavía cuenta como si te derribara un enemigo. La corrección está en camino.
+[/list]
+
+[size=4][b][color=#c0473a]Instalación[/color][/b][/size]
+[list=1]
+[*]Descomprime el archivo donde quieras y cierra el juego.
+[*]Ejecuta [font=Courier New]install.bat[/font]. Encuentra el juego a través de Steam y primero hace una copia de tus guardados en [font=Courier New]Saved Games\kingdomcome_backups[/font].
+[*]Inicia el juego desde Steam como siempre. Todos necesitan la misma versión del mod.
+[/list]
+
+Desinstalar: [font=Courier New]uninstall.bat[/font]. Tus guardados no se tocan.
+
+[size=4][b][color=#c0473a]Cómo jugar[/color][/b][/size]
+[list=1]
+[*]Todos cargan un guardado posterior al prólogo o empiezan una partida nueva con «Saltar el prólogo: Sí». [b]Una partida nueva puede borrar los guardados antiguos de su línea:[/b] haz una copia y lee lo que pregunta el juego.
+[*]Un jugador pulsa [b]F7[/b] (o Esc → «Cooperativo») y elige «Crear partida para amigos». Ahí aparece el código de la sala.
+[*]Los demás eligen «Entrar con un código» o aceptan la invitación de Steam. Hay que ser amigo del anfitrión en Steam; para jugar con otros, el anfitrión elige «Crear partida pública».
+[*]¿Estáis lejos? F7 → jugadores → nombre del amigo → ir hasta él.
+[/list]
+
+Teclas:
+[list]
+[*][b]F7[/b] — el libro del cooperativo (menú)
+[*][b]E[/b] junto a un amigo — hablar con él
+[*][b]Y[/b] — chat
+[*][b]Botón central del ratón[/b] — marca
+[*][b]F8[/b] — seguir a un amigo tras su viaje rápido (en 30 s)
+[/list]
+
+En el libro también hay un «Equipo de probador»: el mejor equipo, 100 000 groschen y todas las habilidades a 20. Cambia a tu personaje para siempre, así que no lo uses si quieres jugar normalmente.
+
+[size=4][b][color=#c0473a]Informes y registro[/color][/b][/size]
+Esta beta envía su registro al autor: al iniciar y al salir, cada minuto en cooperativo (cada 3 minutos a solas) y cuando algo se rompe. Antes se eliminan los nombres, el chat, los códigos de sala, los Steam ID, las direcciones y las carpetas, y los volcados de memoria no se envían nunca. Al iniciar, el mod también pregunta a GitHub si hay una versión nueva. Para desactivar los informes, pon esto en [font=Courier New]Bin\Win64\co_deliverance.ini[/font]:
+[telemetry] send_reports=0
+Con [font=Courier New]send_logs=0[/font] en su lugar solo se desactivan los registros y los informes de errores siguen activos.
+
+[size=4][b][color=#c0473a]Requisitos[/color][/b][/size]
+Kingdom Come: Deliverance en Steam, la versión actual (1.9.8). Todos necesitan la misma versión del mod. Otros mods: solo se puede entrar con los que también tenga el anfitrión.
+
+[size=4][b][color=#c0473a]Licencia[/color][/b][/size]
+© 2026 ImmortalSouull. Todos los derechos reservados — este mod [b]no es de código abierto[/b]. Solo se publica aquí en GitHub y en [url=https://www.nexusmods.com/kingdomcomedeliverance/mods/2571]Nexus Mods[/url]. Puedes jugarlo, mostrarlo en vídeos y directos (indica el mod, su autor ImmortalSouull y la página de la que lo descargaste, con un enlace) y añadirlo a colecciones de Nexus. Volver a subirlo, versiones modificadas, traducciones y reutilizar el código requieren mi permiso — Discord: [b]immortal_souul[/b]. Términos completos: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/LICENSE]LICENSE[/url]; partes de terceros: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Português (BR)]
+[b]Kingdom Come Co-Deliverance[/b] — cooperativo para o primeiro [b]Kingdom Come: Deliverance[/b]: vivam juntos a história do anfitrião, até 4 jogadores.
+
+[color=#9a948e][b]Primeira beta pública (v0.4.11) — espere bugs.[/b] Até agora o mod foi testado em um único PC, com um programa fazendo o papel de 1 a 3 amigos. Ninguém ainda o experimentou com vários jogadores reais pelo Steam, então você pode ser um dos primeiros. Se algo quebrar, aperte F7 → "Enviar o log ao autor" ou escreva na página do Nexus: ajuda muito.[/color]
+
+[size=4][b][color=#c0473a]O que já funciona[/color][/b][/size]
+[list]
+[*]Até 4 jogadores. Entrada por convite do Steam ou código da sala, também no meio do jogo. Se o anfitrião sair, outro jogador assume.
+[*][b]A história do anfitrião é compartilhada:[/b] missões e objetivos começam, avançam e terminam também no seu jogo. Nos diálogos do anfitrião, quem está perto vota na resposta.
+[*]Você vê seus amigos andando, cavalgando, lutando e carregando uma tocha, com as próprias roupas e armas.
+[*]Personagens, animais, inimigos e a hora do dia são compartilhados com os amigos por perto; o saque também pode ser compartilhado, e você ganha metade da experiência dos amigos ao seu lado.
+[*]Os inimigos se dividem entre todos os jogadores e lutam com o mesmo em todas as telas.
+[*]Em vez de morrer com um golpe, você cai por 60 s e um amigo pode levantá-lo.
+[*]Chegue perto de um amigo e aperte [b]E[/b]: troca, duelo com aposta, dados, corrida, arco e flecha. Dá até para bater a carteira dele.
+[*]"Companheirismo": um ramo de habilidades que só cresce jogando juntos, 8 níveis e 8 habilidades.
+[*]Se um amigo for preso, você tem 60 s para pagar a fiança a qualquer guarda.
+[*]Chat, marcações, sinais na bússola, chat de voz (desligado no começo).
+[*][b]Os saves cooperativos vão para uma linha de jogo separada[/b], seus saves de um jogador ficam como estão.
+[*]Em um novo jogo dá para pular o prólogo.
+[*]Menu e avisos em inglês, russo, polonês, alemão, tcheco, espanhol, português (Brasil) e chinês (simplificado).
+[/list]
+
+[size=4][b][color=#c0473a]O que ainda falta[/color][/b][/size]
+[list]
+[*]Dormir e esperar juntos: se um jogador dorme, o tempo pode pular para todos, e missões com limite de tempo podem falhar.
+[*]Assistir às cenas juntos: só vê quem a iniciou, os outros recebem um aviso.
+[*]As histórias das DLCs não foram testadas no cooperativo.
+[*]Perder uma briga de socos de missão ainda conta como ser derrubado por um inimigo. A correção está a caminho.
+[/list]
+
+[size=4][b][color=#c0473a]Instalação[/color][/b][/size]
+[list=1]
+[*]Extraia o arquivo onde quiser e feche o jogo.
+[*]Execute [font=Courier New]install.bat[/font]. Ele encontra o jogo pelo Steam e antes faz uma cópia dos seus saves em [font=Courier New]Saved Games\kingdomcome_backups[/font].
+[*]Inicie o jogo pelo Steam como sempre. Todos precisam da mesma versão do mod.
+[/list]
+
+Desinstalar: [font=Courier New]uninstall.bat[/font]. Seus saves não são tocados.
+
+[size=4][b][color=#c0473a]Como jogar[/color][/b][/size]
+[list=1]
+[*]Todos carregam um save depois do prólogo ou começam um novo jogo com "Pular o prólogo: Sim". [b]Um novo jogo pode apagar os saves antigos da linha dele:[/b] faça uma cópia e leia o que o jogo pergunta.
+[*]Um jogador aperta [b]F7[/b] (ou Esc → "Cooperativo") e escolhe "Criar sessão para amigos". O código da sala aparece ali.
+[*]Os outros escolhem "Entrar com um código" ou aceitam o convite do Steam. É preciso ser amigo do anfitrião no Steam; para jogar com outras pessoas, o anfitrião escolhe "Criar sessão pública".
+[*]Estão longe um do outro? F7 → jogadores → nome do amigo → ir até ele.
+[/list]
+
+Teclas:
+[list]
+[*][b]F7[/b] — o livro do cooperativo (menu)
+[*][b]E[/b] perto de um amigo — falar com ele
+[*][b]Y[/b] — chat
+[*][b]Botão do meio do mouse[/b] — marcação
+[*][b]F8[/b] — seguir um amigo depois da viagem rápida dele (em até 30 s)
+[/list]
+
+No livro também há um "Kit de testador": o melhor equipamento, 100.000 groschen e todas as habilidades em 20. Ele muda seu personagem para sempre, então não use se quiser jogar normalmente.
+
+[size=4][b][color=#c0473a]Relatórios e log[/color][/b][/size]
+Esta beta envia o log ao autor: ao iniciar e ao sair, a cada minuto no cooperativo (a cada 3 minutos sozinho) e quando algo quebra. Nomes, chat, códigos de sala, Steam IDs, endereços e pastas são removidos antes, e despejos de memória nunca são enviados. Ao iniciar, o mod também pergunta ao GitHub se há uma versão nova. Para desligar os relatórios, coloque isto em [font=Courier New]Bin\Win64\co_deliverance.ini[/font]:
+[telemetry] send_reports=0
+Com [font=Courier New]send_logs=0[/font] no lugar, só os logs são desligados e os relatórios de erro continuam.
+
+[size=4][b][color=#c0473a]Requisitos[/color][/b][/size]
+Kingdom Come: Deliverance no Steam, a versão atual (1.9.8). Todos precisam da mesma versão do mod. Outros mods: só dá para entrar com os que o anfitrião também tem.
+
+[size=4][b][color=#c0473a]Licença[/color][/b][/size]
+© 2026 ImmortalSouull. Todos os direitos reservados — este mod [b]não é de código aberto[/b]. Ele é publicado só aqui no GitHub e no [url=https://www.nexusmods.com/kingdomcomedeliverance/mods/2571]Nexus Mods[/url]. Você pode jogá-lo, mostrá-lo em vídeos e lives (cite o mod, seu autor ImmortalSouull e a página de onde o baixou, com link) e adicioná-lo a coleções do Nexus. Reenvios, versões modificadas, traduções e reutilização do código precisam da minha permissão — Discord: [b]immortal_souul[/b]. Termos completos: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/LICENSE]LICENSE[/url]; partes de terceiros: [url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=简体中文]
+[b]Kingdom Come Co-Deliverance[/b] — 初代 [b]Kingdom Come: Deliverance[/b]（天国：拯救）的合作模组：和朋友一起经历房主的剧情，最多 4 人。
+
+[color=#9a948e][b]首个公开测试版（v0.4.11）— 难免有错误。[/b] 到目前为止只在一台电脑上测试过，1 到 3 名朋友由程序扮演。还没有人用多个真实玩家通过 Steam 试过，所以你可能是最早的一批。如果出了问题，请按 F7 →“把日志发给作者”，或者在 Nexus 页面留言，这会帮上大忙。[/color]
+
+[size=4][b][color=#c0473a]已经可以用的[/color][/b][/size]
+[list]
+[*]最多 4 名玩家。通过 Steam 邀请或房间代码加入，游戏中途也可以。房主离开后由另一名玩家接替。
+[*][b]房主的剧情是共享的：[/b] 任务和目标在你的游戏里也会开始、推进和完成。房主对话时，站在旁边的人投票决定回答。
+[*]你能看到朋友走路、骑马、战斗、举着火把，穿着自己的衣服，拿着自己的武器。
+[*]NPC、动物、敌人和时间与附近的朋友共享；战利品也可以共享，你还能得到身边朋友一半的经验。
+[*]敌人会分散攻击所有玩家，并且在每个人的屏幕上都和同一名玩家战斗。
+[*]被打倒时不会直接死亡，而是倒地 60 秒，朋友可以把你扶起来。
+[*]走到朋友身边按 [b]E[/b]：交易、带赌注的决斗、骰子、赛跑、射箭，甚至可以偷他的口袋。
+[*]“情谊”：只有一起玩才会成长的技能分支，8 个等级，8 个技能。
+[*]朋友入狱时，你有 60 秒时间向任意一名卫兵交保释金。
+[*]聊天、标记、罗盘上的标识、语音聊天（默认关闭）。
+[*][b]合作存档放在单独的游戏线中[/b]，你的单人存档保持不变。
+[*]新游戏可以跳过序章。
+[*]菜单和提示支持英语、俄语、波兰语、德语、捷克语、西班牙语、葡萄牙语（巴西）和简体中文。
+[/list]
+
+[size=4][b][color=#c0473a]目前还没有的[/color][/b][/size]
+[list]
+[*]一起睡觉和等待：一名玩家睡觉时，所有人的时间都可能跳动，有时限的任务可能失败。
+[*]一起看过场动画：只有触发的玩家能看到，其他人会收到提示。
+[*]DLC 剧情没有在合作模式下测试过。
+[*]任务中的拳斗输了，目前仍算作被敌人打倒。修正正在进行中。
+[/list]
+
+[size=4][b][color=#c0473a]安装[/color][/b][/size]
+[list=1]
+[*]把压缩包解压到任意位置，并关闭游戏。
+[*]运行 [font=Courier New]install.bat[/font]。它会通过 Steam 找到游戏，并先把存档备份到 [font=Courier New]Saved Games\kingdomcome_backups[/font]。
+[*]像平常一样从 Steam 启动游戏。所有人的模组版本必须相同。
+[/list]
+
+卸载：[font=Courier New]uninstall.bat[/font]。不会改动你的存档。
+
+[size=4][b][color=#c0473a]怎么玩[/color][/b][/size]
+[list=1]
+[*]所有人载入序章之后的存档，或者用“跳过序章：是”开始新游戏。[b]新游戏可能会删除该游戏线中的旧存档：[/b] 请先备份，并看清游戏的提示。
+[*]一名玩家按 [b]F7[/b]（或 Esc →“合作”），选择“创建好友房间”，房间代码会显示在那里。
+[*]其他人选择“用代码加入”，或者接受 Steam 邀请。你们必须和房主是 Steam 好友；想和其他人一起玩，房主请选择“创建公开房间”。
+[*]离得太远？F7 → 玩家 → 朋友的名字 → 前往他身边。
+[/list]
+
+按键：
+[list]
+[*][b]F7[/b] — 合作之书（菜单）
+[*]在朋友身边按 [b]E[/b] — 和他交谈
+[*][b]Y[/b] — 聊天
+[*][b]鼠标中键[/b] — 标记
+[*][b]F8[/b] — 朋友快速旅行后跟随他（30 秒内）
+[/list]
+
+书中还有“测试者套装”：最好的装备、100000 格罗申，所有技能 20 级。它会永久改变你的角色，如果想正常游玩，请不要领取。
+
+[size=4][b][color=#c0473a]报告和日志[/color][/b][/size]
+这个测试版会把日志发给作者：启动和退出时、合作时每分钟一次（单人时每 3 分钟一次），以及出错时。名字、聊天、房间代码、Steam ID、地址和文件夹会先被删除，内存转储从不发送。启动时模组还会向 GitHub 查询是否有新版本。要关闭报告，请在 [font=Courier New]Bin\Win64\co_deliverance.ini[/font] 中写入：
+[telemetry] send_reports=0
+如果改写 [font=Courier New]send_logs=0[/font]，则只关闭日志，错误报告仍会发送。
+
+[size=4][b][color=#c0473a]要求[/color][/b][/size]
+Steam 版 Kingdom Come: Deliverance，当前版本（1.9.8）。所有人的模组版本必须相同。其他模组：只有房主也安装了的模组才能带着加入。
+
+[size=4][b][color=#c0473a]许可[/color][/b][/size]
+© 2026 ImmortalSouull。保留所有权利 — 本模组[b]不是开源软件[/b]。它只发布在 GitHub 和 [url=https://www.nexusmods.com/kingdomcomedeliverance/mods/2571]Nexus Mods[/url] 上。你可以游玩它，在视频和直播中展示它（请注明模组名称、作者 ImmortalSouull 以及你下载它的页面并附上链接），也可以把它加入 Nexus 合集。重新上传、修改版本、翻译和复用代码需要获得我的许可 — Discord：[b]immortal_souul[/b]。完整条款：[url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/LICENSE]LICENSE[/url]；第三方部分：[url=https://github.com/ImmortalSouull/kcd1-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url]。
+[/spoiler]
+
+[center][color=#9a948e]Official pages: [url=https://github.com/ImmortalSouull/kcd1-coop]GitHub[/url] · [url=https://www.nexusmods.com/kingdomcomedeliverance/mods/2571]Nexus Mods[/url] · more mods: [url=https://www.nexusmods.com/profile/ImmortalSouull/mods]ImmortalSouull[/url][/color][/center]
